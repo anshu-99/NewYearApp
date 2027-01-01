@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { BookOpen, Compass, Feather, Sparkles, Star } from 'lucide-react';
+import { BookHeart, FileHeart, Gift, Heart, MoonStar } from 'lucide-react';
 import { triggerSoftHaptic } from '../utils/haptics';
 
 export type NavTab = 'story' | 'adored' | 'letters' | 'forever' | 'surprise';
@@ -12,13 +12,13 @@ interface EditorialNavProps {
 const NAV_ITEMS: ReadonlyArray<{
   id: NavTab;
   label: string;
-  icon: typeof BookOpen;
+  icon: typeof BookHeart;
 }> = [
-  { id: 'story', label: 'Story', icon: BookOpen },
-  { id: 'adored', label: 'Adored', icon: Star },
-  { id: 'letters', label: 'Letters', icon: Feather },
-  { id: 'forever', label: 'Forever', icon: Compass },
-  { id: 'surprise', label: 'Surprise', icon: Sparkles },
+  { id: 'story', label: 'Story', icon: BookHeart },
+  { id: 'adored', label: 'Adored', icon: Heart },
+  { id: 'letters', label: 'Letters', icon: FileHeart },
+  { id: 'forever', label: 'Forever', icon: MoonStar },
+  { id: 'surprise', label: 'Surprise', icon: Gift },
 ];
 
 export function EditorialNav({ activeTab, onSelect }: EditorialNavProps) {
